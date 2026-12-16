@@ -22,4 +22,4 @@
 
 ## Demo tips
 - With the default rules, 14 of 60 transactions are flagged (7 foreign, 5 high amount, 3 night-time).
-- No transaction triggers "High velocity" at the default limit of 4 per day. Set the limit to 2 on the Rules page to flag 15 transactions.
+- - No transaction triggers "High velocity" at the default limit of 4 per day. Set the limit to 2 on the Rules page: 15 transactions get the "High velocity" flag and the total flagged rises to 27.
