@@ -47,6 +47,3 @@ docs/                     PRESENTATION_OUTLINE.md
 ## Team
 - Harmandeep: frontend, styling and UI/UX
 - Harkaran : state, rule logic and data
-
-## Screenshots
-Add screenshots to a `screenshots/` folder: Dashboard, Transactions page, Rules page, and one interactive component.
