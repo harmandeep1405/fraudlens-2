@@ -47,3 +47,6 @@ docs/                     PRESENTATION_OUTLINE.md
 ## Team
 - Harmandeep: frontend, styling and UI/UX
 - Harkaran : state, rule logic and data
+
+##Screenshots
+the screenshots are in the screenshots folder
